@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShengMao Chen | Personal Profile</title>
+    <meta name="description" content="Personal single-page website for ShengMao Chen, featuring a dynamic clock and modern design.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <main class="container">
+        <section class="glass-card" id="main-content">
+            <header class="profile-header">
+                <h1 id="user-name" class="gradient-text">ShengMao Chen</h1>
+                <p class="subtitle">Creative Developer & Tech Enthusiast</p>
+            </header>
+
+            <div class="time-display">
+                <div class="time-label">Current Local Time</div>
+                <div id="clock" class="clock-text">--:--:--</div>
+                <div id="date" class="date-text">----/--/--</div>
+            </div>
+
+            <footer class="social-links">
+                <div class="status-indicator">
+                    <span class="pulse"></span>
+                    <span>Live Environment</span>
+                </div>
+            </footer>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
