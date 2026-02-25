@@ -2,6 +2,10 @@
 
 This project is a modern, single-page personal website designed to showcase professional identity with a focus on high-end aesthetics and real-time interaction.
 
+## 🌐 Live Preview
+
+Check out the live version of the homepage here: **[https://oomao.github.io/0225DRL/](https://oomao.github.io/0225DRL/)**
+
 ## 🚀 Features
 
 - **Dynamic Real-Time Clock**: A live clock that displays hours, minutes, and seconds, along with the current date, updated every second.
